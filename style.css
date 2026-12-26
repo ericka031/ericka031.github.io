@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #333333;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 16px;
+
+}
+
+h1 {
+    color: #c2185b;
+}
+
+h2 {
+    color: #451629;
+}
+
+li {
+    color: #cf638e;
+}
+
+.r {
+    background-color: #f8bbd0;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+
+
+.fav {
+    background-color: #f8bbd0;
+
+    padding: 8px;
+    border-radius: 8px;
+}
