@@ -34,3 +34,16 @@ li {
     padding: 8px;
     border-radius: 8px;
 }
+
+.dark {
+    background-color: #2b1520;
+    color: #ffe4ee;
+}
+
+.dark h2 {
+    color: #f8bbd0;
+}
+
+.dark .fav {
+    color: #f3f3f3
+}
