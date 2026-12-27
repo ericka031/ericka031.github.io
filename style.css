@@ -44,11 +44,16 @@ li {
     color: #f8bbd0;
 }
 
+
+
+.dark .r,
 .dark .fav {
-    color: #f3f3f3
+    color: #2b1520;
 }
 
 .photo{
     width: 200px;
     border-radius: 50%;
+    display: block;
+    margin: 0 auto;
 }
