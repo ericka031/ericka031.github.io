@@ -47,3 +47,8 @@ li {
 .dark .fav {
     color: #f3f3f3
 }
+
+.photo{
+    width: 200px;
+    border-radius: 50%;
+}
